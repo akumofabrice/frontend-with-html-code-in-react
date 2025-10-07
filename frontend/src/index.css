@@ -1,0 +1,110 @@
+
+ul,li,h1,h2,a{
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+header{
+    background-color: rgb(46, 238, 46);
+    text-align: center;
+}
+.banner img{
+    width: 100%;
+    max-width: 100%;
+    
+}
+.banner{
+    position: relative;
+}
+.banner .welcome{
+    position: absolute;
+    left: 0px;
+    top: 30%;
+    background-color: rgb(226, 12, 12);
+}
+.banner h2{
+    font-size: 50px;
+}
+.banner span{
+    font-size: 1.3em;
+}
+nav{
+    background-color: rgb(46, 238, 46);
+    padding: 20px;
+    position: sticky;
+    top: 0px;
+
+}
+nav ul{
+    white-space: nowrap;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+nav li{
+    width: 25%;
+    display: inline-block;
+    font-size:25px; 
+}
+main{
+    max-width: 100%;
+    width: 1200px;
+    margin: 40px auto;
+    padding: 0 40px;
+    box-sizing: border-box;
+}
+.images{
+    text-align: center;
+    margin: 80px 0;
+    white-space: nowrap;
+}
+.images li{
+    display: inline-block;
+    width: 40%;
+    margin: 20px 5%;
+}
+.images li img{
+      max-width: 100%;
+}
+footer{
+    background: rgb(46, 238, 46);
+    padding: 10px;
+    text-align: center;
+    margin-top: 10px;
+}
+
+@media  screen and (max-width:  1400px) {
+    .banner .welcome h2{
+        font-size: 15px;
+    }
+    nav li{
+        font-size:20px ;
+    }
+}
+
+@media  screen and (max-width:  940px) {
+    .banner .welcome h2{
+        font-size: 25px;
+    }
+    nav li{
+        font-size: 15px;
+    }
+}
+
+
+@media  screen and (max-width:  780px) {
+    .banner .welcome h2{
+        font-size: 20px;
+    }
+    nav li{
+        font-size: 10px;
+    }
+}
+
+@media  screen and (max-width:  490px) {
+    .banner .welcome h2{
+        font-size: 15px;
+    }
+    nav li{
+        font-size: 7px;
+    }
+}
